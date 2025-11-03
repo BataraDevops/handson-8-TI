@@ -91,8 +91,11 @@ public class BasicInheritancePractice {
         // - Buat object MobilSport dengan parameter:
         //   merk: "Ferrari", warna: "Merah", tahun: 2024, jumlahPintu: 2,
         //   jenisBahanBakar: "Bensin", turbo: true, kecepatanMaksimal: 320
+        MobilSport mobilSport = new MobilSport("Ferrari", "Merah", 2024, 2, "Bensin", true, 320);
         // - Panggil method displayInfo()
+        mobilSport.displayInfo();
         // - Panggil method aktifkanTurbo()
+        mobilSport.aktifkanTurbo();
 
         // Ekspektasi Output:
         // Constructor Kendaraan dipanggil
@@ -113,9 +116,13 @@ public class BasicInheritancePractice {
 
         // Latihan 6: Menggunakan instanceof
         // - Cek apakah mobilSport instanceof MobilSport
+        System.out.println("mobilSport instanceof MobilSport: " + (mobilSport instanceof MobilSport));
         // - Cek apakah mobilSport instanceof Mobil
+        System.out.println("mobilSport instanceof Mobil: " + (mobilSport instanceof Mobil));
         // - Cek apakah mobilSport instanceof Kendaraan
+        System.out.println("mobilSport instanceof MobilSport: " + (mobilSport instanceof MobilSport));
         // - Cek apakah mobilSport instanceof Object
+        System.out.println("mobilSport instanceof Object: " + (mobilSport instanceof Object));
 
         // Ekspektasi Output:
         // mobilSport instanceof MobilSport: true
@@ -125,8 +132,10 @@ public class BasicInheritancePractice {
 
         // Latihan 7: Akses level dan inheritance
         // - Coba akses property protected (merk, warna, tahunProduksi) dari child class -> BISA
+        System.out.println("Protected property (merk): " + mobilSport.merk);
         // - Coba akses property private (nomorRangka) langsung dari child class -> TIDAK BISA
         // - Gunakan getter untuk akses private property
+        System.out.println("Private property via getter (nomorRangka): " + mobilSport.getNomorRangka());
 
         // Ekspektasi Output:
         // Protected property (merk): Ferrari

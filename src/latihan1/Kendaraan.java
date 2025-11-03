@@ -16,7 +16,13 @@ public class Kendaraan {
         this.merk = merk;
         this.warna = warna;
         this.tahunProduksi = tahunProduksi;
+        this.nomorRangka = generateNomorRangka(merk, tahunProduksi);
 
+    }
+
+    private String generateNomorRangka(String merk, int tahunProduksi) {
+        String kode = merk.substring(0, Math.min(3, merk.length())).toUpperCase();
+        return kode + tahunProduksi + String.format("%03d", 1);
     }
 
     // Method untuk menampilkan info

@@ -18,11 +18,15 @@ public class MobilSport extends Mobil {
     @Override
     public void displayInfo() {
         // TODO: Override dan tambahkan info MobilSport
+        super.displayInfo();
+        System.out.println("Turbo : " + (turbo ? "Ya" : "Tidak"));
+        System.out.println("Kecepatan Maksimal: " + kecepatanMaksimal + " Km/jam");
     }
 
     // Method khusus MobilSport
     public void aktifkanTurbo() {
         // TODO: Print "TURBO DIAKTIFKAN! [merk] melaju dengan kecepatan maksimal!"
+        System.out.println("TURBO DIAKTIFKAN! " + merk + " melaju dengan kecepatan maksimal!");
     }
 }
 
